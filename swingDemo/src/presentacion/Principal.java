@@ -81,7 +81,7 @@ public class Principal {
         frmGestionDeUsuarios = new JFrame();
         frmGestionDeUsuarios.setTitle("Gestion de Usuarios 1.0");
         frmGestionDeUsuarios.setBounds(100, 100, 450, 400);
-        frmGestionDeUsuarios.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
+        frmGestionDeUsuarios.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE); // Cuando cierre la ventana se termina la aplicacion
 
         // Se crea una barra de menú (JMenuBar) con dos menú (JMenu) desplegables.
         // Cada menú contiene diferentes opciones (JMenuItem), los cuales tienen un 
@@ -117,7 +117,7 @@ public class Principal {
         JMenuItem menuItemVerInfo = new JMenuItem("Ver Informacion");
         menuItemVerInfo.addActionListener(new ActionListener() {
             public void actionPerformed(ActionEvent e) {
-                // Muestro el InternalFrame para ver información de un usuario
+                // Mustro el InternalFrame para ver información de un usuario
                 conUsrInternalFrame.setVisible(true);
             }
         });
